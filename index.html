@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escola Fundão - Apresentação da Rede</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-brand">
+      <span class="logo-icon">🏫</span>
+      <div>
+        <h1>Escola Fundão</h1>
+        <p>Sistema Integrado de Gestão Escolar - Apresentação da Rede</p>
+      </div>
+    </div>
+    <nav class="topbar-nav">
+      <button data-section="visao-geral" class="nav-btn active">Visão Geral</button>
+      <button data-section="prints" class="nav-btn">Explicação dos Prints</button>
+      <button data-section="questoes" class="nav-btn">Questões de Rede</button>
+      <button data-section="crud" class="nav-btn">Simulador CRUD</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- VISÃO GERAL -->
+    <section id="visao-geral" class="section visible">
+      <h2>Visão Geral do Projeto</h2>
+      <p>
+        Este sistema web foi criado para apoiar a apresentação académica da rede da
+        <strong>Escola Fundão</strong> configurada no Cisco Packet Tracer. Aqui poderá:
+      </p>
+      <ul>
+        <li>Ver e entender cada <strong>print</strong> da configuração de rede.</li>
+        <li>Responder a <strong>questões sobre redes de computadores</strong>.</li>
+        <li>Experimentar um <strong>simulador CRUD</strong> (Criar, Ler, Atualizar e Apagar) de utilizadores do sistema escolar.</li>
+      </ul>
+      <p>
+        Use o menu no topo para navegar entre as secções durante a apresentação.
+      </p>
+    </section>
+
+    <!-- PRINTS -->
+    <section id="prints" class="section">
+      <h2>Explicação dos Prints da Rede</h2>
+      <p>Selecione um print para ver a explicação.</p>
+
+      <div class="prints-grid">
+        <button class="print-card" data-print="1">
+          <img src="prints/print1.png" alt="Portal web Escola Fundão">
+          <span>Print 1 – Portal Web</span>
+        </button>
+        <button class="print-card" data-print="2">
+          <img src="prints/print2.png" alt="Topologia geral da rede">
+          <span>Print 2 – Topologia Geral</span>
+        </button>
+        <button class="print-card" data-print="3">
+          <img src="prints/print3.png" alt="Simulação de pacotes ICMP">
+          <span>Print 3 – Simulação ICMP</span>
+        </button>
+        <button class="print-card" data-print="4">
+          <img src="prints/print4.png" alt="Topologia detalhada com servidores">
+          <span>Print 4 – Servidores e APs</span>
+        </button>
+        <button class="print-card" data-print="5">
+          <img src="prints/print5.png" alt="Tabela de eventos e protocolos">
+          <span>Print 5 – Eventos de Rede</span>
+        </button>
+        <button class="print-card" data-print="6">
+          <img src="prints/print6.png" alt="Configuração DHCP">
+          <span>Print 6 – Servidor DHCP</span>
+        </button>
+        <button class="print-card" data-print="7">
+          <img src="prints/print7.png" alt="Página Web em HTML">
+          <span>Print 7 – Código HTML</span>
+        </button>
+        <button class="print-card" data-print="8">
+          <img src="prints/print8.png" alt="Configuração DNS">
+          <span>Print 8 – Servidor DNS</span>
+        </button>
+        <button class="print-card" data-print="9">
+          <img src="prints/print9.png" alt="Configuração de e-mail">
+          <span>Print 9 – Servidor de E-mail</span>
+        </button>
+        <button class="print-card" data-print="10">
+          <img src="prints/print10.png" alt="Configuração FTP">
+          <span>Print 10 – Servidor FTP</span>
+        </button>
+        <button class="print-card" data-print="11">
+          <img src="prints/print11.png" alt="Access Point Convidados">
+          <span>Print 11 – WiFi Convidados</span>
+        </button>
+        <button class="print-card" data-print="12">
+          <img src="prints/print12.png" alt="Access Point Professores">
+          <span>Print 12 – WiFi Professores</span>
+        </button>
+        <button class="print-card" data-print="13">
+          <img src="prints/print13.png" alt="Access Point Alunos">
+          <span>Print 13 – WiFi Alunos</span>
+        </button>
+        <button class="print-card" data-print="14">
+          <img src="prints/print14.png" alt="Configuração PC wireless via DHCP">
+          <span>Print 14 – PC via DHCP</span>
+        </button>
+        <button class="print-card" data-print="15">
+          <img src="prints/print15.png" alt="Configuração Impressora em rede">
+          <span>Print 15 – Impressora em Rede</span>
+        </button>
+      </div>
+
+      <article id="print-detalhe" class="print-detalhe">
+        <h3>Detalhes do Print</h3>
+        <p>Selecione um dos prints acima para ver a explicação técnica.</p>
+      </article>
+    </section>
+
+    <!-- QUESTÕES -->
+    <section id="questoes" class="section">
+      <h2>Questões sobre Redes de Computadores</h2>
+      <p>Responda às questões abaixo. Pode usar estas perguntas na sua apresentação para interagir com a turma.</p>
+
+      <ol class="quiz-list">
+        <li>
+          <strong>1. Qual é a principal função do servidor DHCP na rede da Escola Fundão?</strong>
+          <details>
+            <summary>Mostrar resposta esperada</summary>
+            <p>
+              O servidor DHCP atribui automaticamente endereços IP, máscara de sub-rede, gateway e DNS
+              aos dispositivos da rede, evitando configuração manual e erros.
+            </p>
+          </details>
+        </li>
+        <li>
+          <strong>2. Explique a diferença entre os serviços DNS e HTTP presentes na topologia.</strong>
+          <details>
+            <summary>Mostrar resposta esperada</summary>
+            <p>
+              O DNS traduz nomes de domínio (por exemplo, <code>www.escolafundao.pt</code>) em endereços IP.
+              O HTTP é o protocolo usado para transferir as páginas Web do servidor para o cliente.
+            </p>
+          </details>
+        </li>
+        <li>
+          <strong>3. Porque é importante separar redes WiFi para alunos, professores e convidados?</strong>
+          <details>
+            <summary>Mostrar resposta esperada</summary>
+            <p>
+              Para aumentar a segurança, controlar acessos e priorizar recursos. Cada SSID pode ter
+              políticas de segurança e largura de banda diferentes.
+            </p>
+          </details>
+        </li>
+        <li>
+          <strong>4. O que significa CRUD e como isso se aplica a sistemas de gestão escolar?</strong>
+          <details>
+            <summary>Mostrar resposta esperada</summary>
+            <p>
+              CRUD significa Create, Read, Update e Delete. Em sistemas de gestão escolar, representa as
+              operações de registar novos alunos/professores, consultar dados, atualizar informações e
+              remover registos.
+            </p>
+          </details>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CRUD -->
+    <section id="crud" class="section">
+      <h2>Simulador CRUD – Gestão de Utilizadores</h2>
+      <p>
+        Este simulador representa uma pequena parte do sistema de gestão escolar, permitindo gerir
+        utilizadores (alunos e professores) apenas no lado do cliente (JavaScript no navegador).
+      </p>
+
+      <form id="user-form" class="card">
+        <input type="hidden" id="user-id">
+        <div class="form-row">
+          <label for="nome">Nome completo</label>
+          <input type="text" id="nome" required placeholder="Digite o nome">
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" required placeholder="exemplo@epfundao.edu.pt">
+        </div>
+        <div class="form-row">
+          <label for="tipo">Tipo de utilizador</label>
+          <select id="tipo" required>
+            <option value="Aluno">Aluno</option>
+            <option value="Professor">Professor</option>
+          </select>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn primary">Guardar</button>
+          <button type="button" id="cancelar-edicao" class="btn" hidden>Cancelar edição</button>
+        </div>
+      </form>
+
+      <div class="card">
+        <div class="table-header">
+          <h3>Registos existentes</h3>
+          <input type="search" id="filtro" placeholder="Filtrar por nome ou email">
+        </div>
+        <table id="user-table">
+          <thead>
+            <tr>
+              <th>Nome</th>
+              <th>Email</th>
+              <th>Tipo</th>
+              <th>Ações</th>
+            </tr>
+          </thead>
+          <tbody>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>Trabalho académico - Simulação de rede e sistema web. Autor: [Preencha o seu nome].</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>                                

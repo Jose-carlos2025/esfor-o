@@ -1,0 +1,375 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top left, #132a46, #020617 55%, #000 100%);
+  color: #e5e7eb;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1.5rem;
+  background: rgba(15, 23, 42, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.topbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.logo-icon {
+  font-size: 1.75rem;
+}
+
+.topbar-brand h1 {
+  font-size: 1.25rem;
+  color: #f9fafb;
+}
+
+.topbar-brand p {
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+.topbar-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.nav-btn {
+  border: none;
+  border-radius: 999px;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.85rem;
+  background: transparent;
+  color: #e5e7eb;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, transform 0.1s;
+}
+
+.nav-btn:hover {
+  background: rgba(148, 163, 184, 0.2);
+}
+
+.nav-btn.active {
+  background: linear-gradient(135deg, #22c55e, #3b82f6);
+  color: #0b1120;
+}
+
+main {
+  max-width: 1100px;
+  margin: 1.5rem auto 2.5rem;
+  padding: 0 1rem 2rem;
+  background: radial-gradient(circle at top, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.98));
+  border-radius: 24px;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);
+}
+
+.section {
+  display: none;
+  padding: 1.75rem 1.75rem 0;
+}
+
+.section.visible {
+  display: block;
+}
+
+.section h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.75rem;
+  color: #f9fafb;
+}
+
+.section p {
+  margin-bottom: 0.75rem;
+  color: #d1d5db;
+}
+
+ul {
+  margin-left: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+li {
+  margin-bottom: 0.35rem;
+}
+
+.prints-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.9rem;
+  margin: 1.2rem 0 1.6rem;
+}
+
+.print-card {
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 16px;
+  overflow: hidden;
+  background: rgba(15, 23, 42, 0.9);
+  cursor: pointer;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+}
+
+.print-card img {
+  display: block;
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+.print-card span {
+  padding: 0.55rem 0.7rem 0.65rem;
+  font-size: 0.85rem;
+  color: #e5e7eb;
+}
+
+.print-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
+}
+
+.print-detalhe {
+  border-top: 1px solid rgba(148, 163, 184, 0.25);
+  padding-top: 1.1rem;
+  padding-bottom: 1.6rem;
+}
+
+.print-detalhe h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.quiz-list {
+  margin-top: 0.75rem;
+  padding-left: 1.25rem;
+}
+
+.quiz-list li {
+  margin-bottom: 0.9rem;
+}
+
+details {
+  margin-top: 0.35rem;
+  background: rgba(15, 23, 42, 0.8);
+  border-radius: 12px;
+  padding: 0.45rem 0.75rem;
+  border: 1px dashed rgba(148, 163, 184, 0.5);
+}
+
+details summary {
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: #a5b4fc;
+}
+
+details p {
+  margin-top: 0.4rem;
+  font-size: 0.9rem;
+}
+
+.card {
+  background: rgba(15, 23, 42, 0.95);
+  border-radius: 18px;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  padding: 1rem 1.1rem 1.2rem;
+  margin-top: 1.1rem;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin-bottom: 0.75rem;
+}
+
+label {
+  font-size: 0.85rem;
+  color: #cbd5f5;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="search"],
+select {
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.5);
+  background: rgba(15, 23, 42, 0.9);
+  color: #e5e7eb;
+  padding: 0.45rem 0.9rem;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+input::placeholder {
+  color: #6b7280;
+}
+
+input:focus,
+select:focus {
+  border-color: #22c55e;
+  box-shadow: 0 0 0 1px rgba(34, 197, 94, 0.25);
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.4rem;
+}
+
+.btn {
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  background: transparent;
+  color: #e5e7eb;
+  padding: 0.45rem 1rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s, border-color 0.2s;
+}
+
+.btn.primary {
+  border-color: transparent;
+  background: linear-gradient(135deg, #22c55e, #3b82f6);
+  color: #020617;
+  font-weight: 600;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  background: rgba(148, 163, 184, 0.2);
+}
+
+.btn.primary:hover {
+  background: linear-gradient(135deg, #16a34a, #2563eb);
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.6rem;
+}
+
+.table-header h3 {
+  font-size: 1rem;
+  color: #e5e7eb;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+th,
+td {
+  padding: 0.45rem 0.35rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(51, 65, 85, 0.7);
+}
+
+th {
+  font-weight: 600;
+  color: #9ca3af;
+}
+
+tbody tr:nth-child(even) {
+  background: rgba(15, 23, 42, 0.7);
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0.15rem 0.55rem;
+  font-size: 0.75rem;
+}
+
+.tag.aluno {
+  background: rgba(56, 189, 248, 0.15);
+  color: #7dd3fc;
+}
+
+.tag.professor {
+  background: rgba(249, 115, 22, 0.12);
+  color: #fed7aa;
+}
+
+.acoes {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.acoes button {
+  font-size: 0.75rem;
+  padding: 0.2rem 0.6rem;
+}
+
+.acoes .editar {
+  border-color: rgba(34, 197, 94, 0.7);
+}
+
+.acoes .apagar {
+  border-color: rgba(239, 68, 68, 0.7);
+}
+
+.footer {
+  max-width: 1100px;
+  margin: 0 auto 1rem;
+  padding: 0.25rem 1rem;
+  text-align: center;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+@media (max-width: 700px) {
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.6rem;
+  }
+
+  main {
+    margin-top: 1rem;
+    padding: 0.5rem 0.5rem 1.25rem;
+  }
+
+  .section {
+    padding-inline: 1rem;
+  }
+
+  .table-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+}
